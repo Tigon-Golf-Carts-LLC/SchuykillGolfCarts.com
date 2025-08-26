@@ -43,7 +43,15 @@ import {
   WestPennTownshipPage,
   AuburnPage,
   DeerLakePage,
-  LandingvillePage
+  LandingvillePage,
+  NewPhiladelphiaPage,
+  PortCarbonPage,
+  ShenandoahPage,
+  MahanoyCityPage,
+  MountCarmelPage,
+  AshlandPage,
+  FrackvillePage,
+  GirardvillePage
 } from "@/pages/locations/SchuylkillCountyLocationPages";
 
 
@@ -147,6 +155,14 @@ export default function App() {
             <Route path="/auburn-golf-carts" component={AuburnPage} />
             <Route path="/deer-lake-golf-carts" component={DeerLakePage} />
             <Route path="/landingville-golf-carts" component={LandingvillePage} />
+            <Route path="/new-philadelphia-golf-carts" component={NewPhiladelphiaPage} />
+            <Route path="/port-carbon-golf-carts" component={PortCarbonPage} />
+            <Route path="/shenandoah-golf-carts" component={ShenandoahPage} />
+            <Route path="/mahanoy-city-golf-carts" component={MahanoyCityPage} />
+            <Route path="/mount-carmel-golf-carts" component={MountCarmelPage} />
+            <Route path="/ashland-golf-carts" component={AshlandPage} />
+            <Route path="/frackville-golf-carts" component={FrackvillePage} />
+            <Route path="/girardville-golf-carts" component={GirardvillePage} />
 
 
 

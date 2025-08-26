@@ -87,3 +87,43 @@ export function LandingvillePage() {
   const municipality = SCHUYLKILL_COUNTY_MUNICIPALITIES.find(m => m.slug === 'landingville')!;
   return <LocationPageTemplate municipality={municipality} />;
 }
+
+export function NewPhiladelphiaPage() {
+  const municipality = SCHUYLKILL_COUNTY_MUNICIPALITIES.find(m => m.slug === 'new-philadelphia')!;
+  return <LocationPageTemplate municipality={municipality} />;
+}
+
+export function PortCarbonPage() {
+  const municipality = SCHUYLKILL_COUNTY_MUNICIPALITIES.find(m => m.slug === 'port-carbon')!;
+  return <LocationPageTemplate municipality={municipality} />;
+}
+
+export function ShenandoahPage() {
+  const municipality = SCHUYLKILL_COUNTY_MUNICIPALITIES.find(m => m.slug === 'shenandoah')!;
+  return <LocationPageTemplate municipality={municipality} />;
+}
+
+export function MahanoyCityPage() {
+  const municipality = SCHUYLKILL_COUNTY_MUNICIPALITIES.find(m => m.slug === 'mahanoy-city')!;
+  return <LocationPageTemplate municipality={municipality} />;
+}
+
+export function MountCarmelPage() {
+  const municipality = SCHUYLKILL_COUNTY_MUNICIPALITIES.find(m => m.slug === 'mount-carmel')!;
+  return <LocationPageTemplate municipality={municipality} />;
+}
+
+export function AshlandPage() {
+  const municipality = SCHUYLKILL_COUNTY_MUNICIPALITIES.find(m => m.slug === 'ashland')!;
+  return <LocationPageTemplate municipality={municipality} />;
+}
+
+export function FrackvillePage() {
+  const municipality = SCHUYLKILL_COUNTY_MUNICIPALITIES.find(m => m.slug === 'frackville')!;
+  return <LocationPageTemplate municipality={municipality} />;
+}
+
+export function GirardvillePage() {
+  const municipality = SCHUYLKILL_COUNTY_MUNICIPALITIES.find(m => m.slug === 'girardville')!;
+  return <LocationPageTemplate municipality={municipality} />;
+}
