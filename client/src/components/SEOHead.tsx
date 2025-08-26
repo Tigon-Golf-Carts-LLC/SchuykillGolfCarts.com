@@ -13,10 +13,10 @@ interface SEOHeadProps {
 export default function SEOHead({ 
   title, 
   description, 
-  keywords = "golf carts, Sussex County, electric golf carts, golf cart sales, golf cart service, Rehoboth Beach golf carts, Delaware golf carts", 
+  keywords = "golf carts, Schuylkill County, electric golf carts, golf cart sales, golf cart service, Pottsville golf carts, Pennsylvania golf carts", 
   canonicalUrl,
   townName,
-  ogImage = "/attached_assets/Delaware Golf Carts (1)_1756223019614.png",
+  ogImage = "/attached_assets/Delaware Golf Carts_1756222749921.png",
   ogType = "website"
 }: SEOHeadProps) {
   useEffect(() => {
@@ -61,23 +61,23 @@ export default function SEOHead({
     // Set favicon
     const existingFavicon = document.querySelector('link[rel="icon"]');
     if (existingFavicon) {
-      existingFavicon.setAttribute("href", "/attached_assets/Delaware Golf Carts (1)_1756223019614.png");
+      existingFavicon.setAttribute("href", "/attached_assets/Delaware Golf Carts_1756222749921.png");
     } else {
       const favicon = document.createElement("link");
       favicon.rel = "icon";
       favicon.type = "image/png";
-      favicon.href = "/attached_assets/Delaware Golf Carts (1)_1756223019614.png";
+      favicon.href = "/attached_assets/Delaware Golf Carts_1756222749921.png";
       document.head.appendChild(favicon);
     }
 
     // Set apple touch icon
     const existingAppleIcon = document.querySelector('link[rel="apple-touch-icon"]');
     if (existingAppleIcon) {
-      existingAppleIcon.setAttribute("href", "/attached_assets/Delaware Golf Carts (1)_1756223019614.png");
+      existingAppleIcon.setAttribute("href", "/attached_assets/Delaware Golf Carts_1756222749921.png");
     } else {
       const appleIcon = document.createElement("link");
       appleIcon.rel = "apple-touch-icon";
-      appleIcon.href = "/attached_assets/Delaware Golf Carts (1)_1756223019614.png";
+      appleIcon.href = "/attached_assets/Delaware Golf Carts_1756222749921.png";
       document.head.appendChild(appleIcon);
     }
 
@@ -97,8 +97,8 @@ export default function SEOHead({
     updateOGTag("og:title", title);
     updateOGTag("og:description", description);
     updateOGTag("og:type", ogType);
-    updateOGTag("og:image", `https://delawaregolfcarts.com${ogImage}`);
-    updateOGTag("og:site_name", "Delaware Golf Carts");
+    updateOGTag("og:image", `https://schuylkillgolfcarts.com${ogImage}`);
+    updateOGTag("og:site_name", "Schuylkill Golf Carts");
     updateOGTag("og:locale", "en_US");
     if (canonicalUrl) {
       updateOGTag("og:url", canonicalUrl);
@@ -120,9 +120,9 @@ export default function SEOHead({
     updateTwitterTag("twitter:card", "summary_large_image");
     updateTwitterTag("twitter:title", title);
     updateTwitterTag("twitter:description", description);
-    updateTwitterTag("twitter:image", `https://delawaregolfcarts.com${ogImage}`);
-    updateTwitterTag("twitter:site", "@delawaregolfcarts");
-    updateTwitterTag("twitter:creator", "@delawaregolfcarts");
+    updateTwitterTag("twitter:image", `https://schuylkillgolfcarts.com${ogImage}`);
+    updateTwitterTag("twitter:site", "@schuylkillgolfcarts");
+    updateTwitterTag("twitter:creator", "@schuylkillgolfcarts");
 
     // Structured Data (JSON-LD)
     if (townName) {

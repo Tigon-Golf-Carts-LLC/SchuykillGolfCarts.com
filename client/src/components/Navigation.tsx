@@ -36,14 +36,14 @@ export default function Navigation() {
             <div className="rounded-lg">
               <img 
                 src="/attached_assets/Delaware Golf Carts_1756222749921.png" 
-                alt="Delaware Golf Carts Logo" 
+                alt="Schuylkill Golf Carts Logo" 
                 className="h-20 w-20 object-contain"
               />
             </div>
             <Link href="/">
               <div className="cursor-pointer">
                 <div className="text-lg font-bold text-theme-primary" style={{lineHeight: '1.1'}}>
-                  DELAWARE<br />
+                  SCHUYLKILL<br />
                   GOLF CARTS
                 </div>
               </div>
@@ -67,26 +67,26 @@ export default function Navigation() {
                 </Link>
               ))}
               
-              {/* Counties Dropdown */}
+              {/* Locations Dropdown */}
               <DropdownMenu>
                 <DropdownMenuTrigger className="flex items-center px-3 py-2 text-sm font-medium text-gray-700 hover:text-gray-900 transition-colors">
-                  Counties
+                  Locations
                   <ChevronDown className="ml-1 h-4 w-4" />
                 </DropdownMenuTrigger>
                 <DropdownMenuContent align="end">
                   <DropdownMenuItem asChild>
-                    <Link href="/new-castle-county-golf-carts" className="w-full">
-                      New Castle County
+                    <Link href="/pottsville-golf-carts" className="w-full">
+                      Pottsville
                     </Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/kent-county-golf-carts" className="w-full">
-                      Kent County
+                    <Link href="/schuylkill-haven-golf-carts" className="w-full">
+                      Schuylkill Haven
                     </Link>
                   </DropdownMenuItem>
                   <DropdownMenuItem asChild>
-                    <Link href="/sussex-county-golf-carts" className="w-full">
-                      Sussex County
+                    <Link href="/tamaqua-golf-carts" className="w-full">
+                      Tamaqua
                     </Link>
                   </DropdownMenuItem>
                 </DropdownMenuContent>
@@ -153,31 +153,31 @@ export default function Navigation() {
                     </Link>
                   ))}
                   
-                  {/* Mobile Counties Section */}
+                  {/* Mobile Locations Section */}
                   <div className="border-t pt-4">
                     <div className="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-2">
-                      Counties
+                      Locations
                     </div>
                     <Link
-                      href="/new-castle-county-golf-carts"
+                      href="/pottsville-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
-                      New Castle County
+                      Pottsville
                     </Link>
                     <Link
-                      href="/kent-county-golf-carts"
+                      href="/schuylkill-haven-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
-                      Kent County
+                      Schuylkill Haven
                     </Link>
                     <Link
-                      href="/sussex-county-golf-carts"
+                      href="/tamaqua-golf-carts"
                       className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
-                      Sussex County
+                      Tamaqua
                     </Link>
                   </div>
                   

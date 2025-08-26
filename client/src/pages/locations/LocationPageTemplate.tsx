@@ -5,8 +5,7 @@ import { MapPin, Phone, Mail, Clock, Star, Shield, Truck, ArrowRight } from "luc
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
-import { generateSimpleDelawareMapsEmbed } from "@/utils/delawareGoogleMaps";
-import type { Municipality } from "@/data/sussexCountyMunicipalities";
+import type { Municipality } from "@/data/schuylkillCountyMunicipalities";
 
 interface LocationPageProps {
   municipality: Municipality;
@@ -47,10 +46,10 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
   return (
     <>
       <SEOHead 
-        title={`${name} Golf Carts | DENAGO & EVOLUTION Sales & Rentals Delaware`}
-        description={`Professional golf cart sales, rentals, and service in ${name}, Delaware. DENAGO and EVOLUTION electric vehicles with expert service throughout Delaware.`}
-        keywords={`${name} golf carts, ${slug} golf cart sales, Delaware golf cart rentals, DENAGO ${name}, EVOLUTION ${name}, Delaware golf carts`}
-        canonicalUrl={`https://delawaregolfcarts.com${municipality.url}`}
+        title={`${name} Golf Carts | DENAGO & EVOLUTION Sales & Rentals Pennsylvania`}
+        description={`Professional golf cart sales, rentals, and service in ${name}, Pennsylvania. DENAGO and EVOLUTION electric vehicles with expert service throughout Schuylkill County.`}
+        keywords={`${name} golf carts, ${slug} golf cart sales, Pennsylvania golf cart rentals, DENAGO ${name}, EVOLUTION ${name}, Schuylkill County golf carts`}
+        canonicalUrl={`https://schuylkillgolfcarts.com${municipality.url}`}
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_ZIJgnM0qSLqCnmqzAiha0w_Tcds7ckvRe6FNLFDKo_aDg_1755541056710.jpeg"
         ogType="website"
       />
@@ -70,7 +69,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-4xl mx-auto">
               Premium DENAGO and EVOLUTION electric golf cart sales, rentals, and service 
-              in {name}, Delaware. Your trusted Delaware golf cart specialists.
+              in {name}, Pennsylvania. Your trusted Schuylkill County golf cart specialists.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-844-6638">
@@ -96,8 +95,8 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                 Golf Cart Services in {name}
               </h2>
               <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                Comprehensive golf cart solutions for residents and businesses in {name}, Delaware. 
-                From sales to service, we're your local Delaware golf cart experts.
+                Comprehensive golf cart solutions for residents and businesses in {name}, Pennsylvania. 
+                From sales to service, we're your local Schuylkill County golf cart experts.
               </p>
             </div>
 
@@ -153,7 +152,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                       <Mail className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Email</p>
-                        <p className="text-gray-600">info@delawaregolfcarts.com</p>
+                        <p className="text-gray-600">info@schuylkillgolfcarts.com</p>
                       </div>
                     </div>
                     <div className="flex items-center">
@@ -167,7 +166,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                       <MapPin className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Service Area</p>
-                        <p className="text-gray-600">{name} & Delaware</p>
+                        <p className="text-gray-600">{name} & Schuylkill County</p>
                       </div>
                     </div>
                   </div>
@@ -185,7 +184,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                 Find Us in {name}
               </h2>
               <p className="text-xl text-gray-600">
-                We serve {name} and all surrounding areas in Delaware
+                We serve {name} and all surrounding areas in Schuylkill County
               </p>
             </div>
             
@@ -201,7 +200,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                         <MapPin className="w-5 h-5 text-theme-orange mr-3" />
                         <div>
                           <p className="font-semibold">Primary Service Location</p>
-                          <p className="text-gray-600">{name}, Delaware</p>
+                          <p className="text-gray-600">{name}, Pennsylvania</p>
                         </div>
                       </div>
                       <div className="flex items-center">
@@ -215,7 +214,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                         <Star className="w-5 h-5 text-theme-orange mr-3" />
                         <div>
                           <p className="font-semibold">Coverage Area</p>
-                          <p className="text-gray-600">All of Delaware</p>
+                          <p className="text-gray-600">All of Schuylkill County</p>
                         </div>
                       </div>
                     </div>
@@ -225,14 +224,14 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               
               <div className="w-full h-96 rounded-lg shadow-lg overflow-hidden">
                 <iframe
-                  src={generateSimpleDelawareMapsEmbed(name, municipality.coordinates)}
+                  src={`https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15000!2d${municipality.coordinates.lng}!3d${municipality.coordinates.lat}!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z${encodeURIComponent(name + ', PA')}!5e0!3m2!1sen!2sus!4v1756231800000!5m2!1sen!2sus`}
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title={`Map of ${name}, Delaware - Delaware Golf Carts Service Area`}
+                  title={`Map of ${name}, Pennsylvania - Schuylkill Golf Carts Service Area`}
                 />
               </div>
             </div>
@@ -246,8 +245,8 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               Ready to Get Started in {name}?
             </h2>
             <p className="text-xl mb-8">
-              Contact Delaware Golf Carts today for expert golf cart sales, rentals, and service 
-              throughout {name} and all of Delaware.
+              Contact Schuylkill Golf Carts today for expert golf cart sales, rentals, and service 
+              throughout {name} and all of Schuylkill County.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-844-6638">
