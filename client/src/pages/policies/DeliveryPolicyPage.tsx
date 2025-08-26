@@ -5,9 +5,9 @@ export default function DeliveryPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Delivery Policy | Lackawanna County Golf Carts"
-        description="Learn about delivery options, fees, and policies for golf cart purchases and rentals in Lackawanna County, Pennsylvania. Free delivery zones and scheduling information."
-        keywords="delivery policy, golf cart delivery, Lackawanna County delivery, Pennsylvania golf cart shipping"
+        title="Delivery Policy | Schuylkill Golf Carts"
+        description="Learn about delivery options, fees, and policies for golf cart purchases and rentals in Schuylkill County, Pennsylvania. Free delivery zones and scheduling information."
+        keywords="delivery policy, golf cart delivery, Schuylkill County delivery, Pennsylvania golf cart shipping"
       />
       
       {/* Hero Section */}
@@ -33,7 +33,7 @@ export default function DeliveryPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Delivery Overview</h2>
               <p className="mb-6">
-                Lackawanna County Golf Carts offers comprehensive delivery services throughout Pennsylvania 
+                Schuylkill Golf Carts offers comprehensive delivery services throughout Pennsylvania 
                 and surrounding areas. Our delivery policy ensures safe, timely, and professional 
                 transport of your golf cart purchase or rental.
               </p>
@@ -42,7 +42,7 @@ export default function DeliveryPolicyPage() {
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Free Delivery Zone</h3>
               <p className="mb-4">Complimentary delivery within:</p>
               <ul className="list-disc pl-6 mb-6">
-                <li>All Lackawanna County municipalities (39 locations)</li>
+                <li>All Schuylkill County municipalities (23 locations)</li>
                 <li>20-mile radius from TIGON Golf Carts Pocono location</li>
                 <li>15-mile radius from TIGON Golf Carts Scranton location</li>
                 <li>Minimum purchase of $5,000 for golf cart sales</li>

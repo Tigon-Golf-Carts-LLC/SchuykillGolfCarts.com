@@ -19,17 +19,17 @@ export default function LocationSchema({
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      "name": `Delaware Golf Carts - ${municipalityName} ${municipalityType}`,
-      "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, Delaware. Premium DENAGO and Evolution electric golf carts available.`,
-      "url": `https://delawaregolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
-      "logo": "https://delawaregolfcarts.com/attached_assets/Delaware Golf Carts_logo.png",
-      "image": "https://delawaregolfcarts.com/attached_assets/Delaware Golf Carts_logo.png",
+      "name": `Schuylkill Golf Carts - ${municipalityName} ${municipalityType}`,
+      "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, Pennsylvania. Premium DENAGO and Evolution electric golf carts available.`,
+      "url": `https://schuylkillgolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
+      "logo": "https://schuylkillgolfcarts.com/attached_assets/Delaware Golf Carts_1756222749921.png",
+      "image": "https://schuylkillgolfcarts.com/attached_assets/Delaware Golf Carts_1756222749921.png",
       "telephone": "1-844-844-6638",
-      "email": "info@delawaregolfcarts.com",
+      "email": "info@schuylkillgolfcarts.com",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": municipalityName,
-        "addressRegion": "DE",
+        "addressRegion": "PA",
         "addressCountry": "US"
       },
       "geo": {
@@ -42,10 +42,10 @@ export default function LocationSchema({
         "name": `${municipalityName} ${municipalityType}`,
         "containedInPlace": {
           "@type": "AdministrativeArea",
-          "name": "Delaware",
+          "name": "Schuylkill County",
           "containedInPlace": {
             "@type": "State",
-            "name": "Delaware"
+            "name": "Pennsylvania"
           }
         }
       },

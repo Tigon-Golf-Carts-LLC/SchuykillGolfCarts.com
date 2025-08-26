@@ -1,5 +1,5 @@
-// Delaware Golf Carts - Professional Dealership Background Images
-// 7 new professional Delaware golf cart dealership images for dynamic backgrounds
+// Schuylkill Golf Carts - Professional Dealership Background Images
+// 7 professional golf cart dealership images for dynamic backgrounds
 
 import image1 from "@assets/Delaware Golf Carts -Delaware Golf Cart Dealership_1756222327804.jpeg";
 import image2 from "@assets/Delaware Golf Carts -Delaware Golf Cart Dealership 2_1756222327804.jpeg";
@@ -21,20 +21,20 @@ export const backgroundImages = [
 
 // Page-specific background image assignments for consistency
 export const pageBackgrounds = {
-  home: image1,           // Delaware Golf Carts main dealership for homepage
-  inventory: image2,      // Delaware Golf Carts showroom display
-  rentals: image3,        // Delaware Golf Carts service-focused view
-  services: image4,       // Delaware Golf Carts professional service area
-  about: image5,          // Delaware Golf Carts welcoming interior
-  contact: image6,        // Delaware Golf Carts customer service area
-  showroom: image7,       // Delaware Golf Carts premium showroom
-  denago: image4,         // Delaware Golf Carts service area for Denago vehicles
-  evolution: image5,      // Delaware Golf Carts interior for Evolution vehicles
-  vehicle: image3,        // Delaware Golf Carts individual vehicle display
-  vehicleDetail: image7,  // Delaware Golf Carts premium vehicle showcase
-  counties: image2,       // Delaware Golf Carts for county pages
-  locations: image6,      // Delaware Golf Carts for location pages
-  default: image1,        // Delaware Golf Carts main dealership as fallback
+  home: image1,           // Schuylkill Golf Carts main dealership for homepage
+  inventory: image2,      // Schuylkill Golf Carts showroom display
+  rentals: image3,        // Schuylkill Golf Carts service-focused view
+  services: image4,       // Schuylkill Golf Carts professional service area
+  about: image5,          // Schuylkill Golf Carts welcoming interior
+  contact: image6,        // Schuylkill Golf Carts customer service area
+  showroom: image7,       // Schuylkill Golf Carts premium showroom
+  denago: image4,         // Schuylkill Golf Carts service area for Denago vehicles
+  evolution: image5,      // Schuylkill Golf Carts interior for Evolution vehicles
+  vehicle: image3,        // Schuylkill Golf Carts individual vehicle display
+  vehicleDetail: image7,  // Schuylkill Golf Carts premium vehicle showcase
+  counties: image2,       // Schuylkill Golf Carts for county pages
+  locations: image6,      // Schuylkill Golf Carts for location pages
+  default: image1,        // Schuylkill Golf Carts main dealership as fallback
 };
 
 // Function to get background image for a specific page

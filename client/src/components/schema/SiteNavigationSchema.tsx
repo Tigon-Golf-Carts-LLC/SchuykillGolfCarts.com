@@ -12,13 +12,13 @@ interface SiteNavigationSchemaProps {
 
 export default function SiteNavigationSchema({ 
   navigationItems = [
-    { name: "Home", url: "https://lackawannagolfcarts.com/", description: "Lackawanna County Golf Carts homepage" },
-    { name: "Inventory", url: "https://lackawannagolfcarts.com/inventory", description: "Browse our golf cart inventory" },
-    { name: "Rentals", url: "https://lackawannagolfcarts.com/rentals", description: "Golf cart rental services" },
-    { name: "Services", url: "https://lackawannagolfcarts.com/services", description: "Golf cart maintenance and repair services" },
-    { name: "Showroom", url: "https://lackawannagolfcarts.com/showroom", description: "Visit our showroom locations" },
-    { name: "About", url: "https://lackawannagolfcarts.com/about", description: "About Lackawanna County Golf Carts" },
-    { name: "Contact", url: "https://lackawannagolfcarts.com/contact", description: "Contact information and locations" }
+    { name: "Home", url: "https://schuylkillgolfcarts.com/", description: "Schuylkill Golf Carts homepage" },
+    { name: "Inventory", url: "https://schuylkillgolfcarts.com/inventory", description: "Browse our golf cart inventory" },
+    { name: "Rentals", url: "https://schuylkillgolfcarts.com/rentals", description: "Golf cart rental services" },
+    { name: "Services", url: "https://schuylkillgolfcarts.com/services", description: "Golf cart maintenance and repair services" },
+    { name: "Showroom", url: "https://schuylkillgolfcarts.com/showroom", description: "Visit our showroom locations" },
+    { name: "About", url: "https://schuylkillgolfcarts.com/about", description: "About Schuylkill Golf Carts" },
+    { name: "Contact", url: "https://schuylkillgolfcarts.com/contact", description: "Contact information and locations" }
   ]
 }: SiteNavigationSchemaProps) {
   useEffect(() => {
@@ -28,8 +28,8 @@ export default function SiteNavigationSchema({
       "name": "Main Navigation",
       "about": {
         "@type": "WebSite",
-        "name": "Atlantic County Golf Carts",
-        "url": "https://lackawannagolfcarts.com"
+        "name": "Schuylkill Golf Carts",
+        "url": "https://schuylkillgolfcarts.com"
       },
       "hasPart": navigationItems.map((item, index) => ({
         "@type": "WebPageElement",
