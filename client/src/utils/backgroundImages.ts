@@ -1,13 +1,13 @@
 // Schuylkill Golf Carts - Professional Dealership Background Images
 // 7 professional golf cart dealership images for dynamic backgrounds
 
-import image1 from "@assets/Delaware Golf Carts -Delaware Golf Cart Dealership_1756222327804.jpeg";
-import image2 from "@assets/Delaware Golf Carts -Delaware Golf Cart Dealership 2_1756222327804.jpeg";
-import image3 from "@assets/Delaware Golf Carts -Delaware Golf Cart Dealership 3_1756222327805.jpeg";
-import image4 from "@assets/Delaware Golf Carts -Delaware Golf Cart Dealership 4_1756222327805.jpeg";
-import image5 from "@assets/Delaware Golf Carts -Delaware Golf Cart Dealership 5_1756222327805.jpeg";
-import image6 from "@assets/Delaware Golf Carts -Delaware Golf Cart Dealership 6_1756222327806.jpeg";
-import image7 from "@assets/Delaware Golf Carts -Delaware Golf Cart Dealership 7_1756222327806.jpeg";
+import image1 from "@assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania_1756238577040.jpeg";
+import image2 from "@assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania 2_1756238577041.jpeg";
+import image3 from "@assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania 3_1756238577041.jpeg";
+import image4 from "@assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania 4_1756238577041.jpeg";
+import image5 from "@assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania 5_1756238577041.jpeg";
+import image6 from "@assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania 6_1756238577042.jpeg";
+import image7 from "@assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania 7_1756238577042.jpeg";
 
 export const backgroundImages = [
   image1,
