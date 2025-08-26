@@ -6,6 +6,7 @@ import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 import type { Municipality } from "@/data/schuylkillCountyMunicipalities";
+import { generateSimpleSchuylkillMapsEmbed } from "@/utils/schuylkillGoogleMaps";
 
 interface LocationPageProps {
   municipality: Municipality;
@@ -224,7 +225,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               
               <div className="w-full h-96 rounded-lg shadow-lg overflow-hidden">
                 <iframe
-                  src={`https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15000!2d${municipality.coordinates.lng}!3d${municipality.coordinates.lat}!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z${encodeURIComponent(name + ', PA')}!5e0!3m2!1sen!2sus!4v1756231800000!5m2!1sen!2sus`}
+                  src={generateSimpleSchuylkillMapsEmbed(name, municipality.coordinates)}
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}

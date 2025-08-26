@@ -365,7 +365,7 @@ export default function HomePage() {
             <div className="relative order-1 lg:order-2">
               <div className="rounded-lg overflow-hidden shadow-lg">
                 <iframe 
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d200000!2d-76.1955!3d40.6859!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c5c2c2c2c2c2c2%3A0x2c2c2c2c2c2c2c2c!2sSchuylkill%20County%2C%20PA%2C%20USA!5e0!3m2!1sen!2sus!4v1756231600000!5m2!1sen!2sus" 
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d100000!2d-76.1955!3d40.6859!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f11.5!3m3!1m2!1s0x89c63bbc94e5b7a5%3A0x8c4c0e6a0a7b9c8d!2sSchuylkill%20County%2C%20PA%2C%20USA!5e0!3m2!1sen!2sus!4v1756232000000!5m2!1sen!2sus" 
                   className="w-full h-64 md:h-80 lg:h-96"
                   style={{border: 0}} 
                   allowFullScreen={true} 
