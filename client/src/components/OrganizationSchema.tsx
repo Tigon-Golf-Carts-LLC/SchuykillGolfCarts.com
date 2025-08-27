@@ -12,8 +12,8 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       "name": "Schuylkill Golf Carts",
       "description": "Premier golf cart dealership in Schuylkill County, Pennsylvania specializing in electric golf carts, sales, service, rentals, and financing serving Pottsville, Tamaqua, Saint Clair, and all Pennsylvania communities.",
       "url": "https://schuylkillgolfcarts.com",
-      "logo": "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania_1756238577040.jpeg",
-      "image": "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania_1756238577040.jpeg",
+      "logo": "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png",
+      "image": "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png",
       "telephone": "1-844-844-6638",
       "email": "info@schuylkillgolfcarts.com",
       "address": {

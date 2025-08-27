@@ -4,8 +4,8 @@
   
   <ShortName>Schuylkill Golf Carts</ShortName>
   <Description>Search Pennsylvania's premier electric golf cart dealership. DENAGO & Evolution vehicles, sales, service, rentals throughout Schuylkill County.</Description>
-  <Image width="16" height="16" type="image/x-icon">https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts_1756301680174.png</Image>
-  <Image width="64" height="64" type="image/png">https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts_1756301680174.png</Image>
+  <Image width="16" height="16" type="image/x-icon">https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png</Image>
+  <Image width="64" height="64" type="image/png">https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png</Image>
   
   <Url type="text/html" method="get" template="https://schuylkillgolfcarts.com/search?q={searchTerms}"/>
   <Url type="application/opensearchdescription+xml" rel="self" template="https://schuylkillgolfcarts.com/opensearch.xml"/>
@@ -29,6 +29,6 @@
   <moz:SearchForm>https://schuylkillgolfcarts.com/</moz:SearchForm>
   <moz:UpdateInterval>7</moz:UpdateInterval>
   <moz:UpdateUrl>https://schuylkillgolfcarts.com/opensearch.xml</moz:UpdateUrl>
-  <moz:IconUpdateUrl>https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts_1756301680174.png</moz:IconUpdateUrl>
+  <moz:IconUpdateUrl>https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png</moz:IconUpdateUrl>
   
 </OpenSearchDescription>
