@@ -18,8 +18,8 @@ export default function ServiceSchema({
   serviceName,
   description,
   serviceType = "Golf Cart Service",
-  provider = "Lackawanna County Golf Carts",
-  areaServed = "Luzerne County, PA",
+  provider = "Schuylkill Golf Carts",
+  areaServed = "Schuylkill County, PA",
   availableChannel = ["https://schema.org/OnlineChannel", "https://schema.org/InStoreChannel"],
   offers = []
 }: ServiceSchemaProps) {
@@ -34,16 +34,16 @@ export default function ServiceSchema({
         "@type": "LocalBusiness",
         "name": provider,
         "telephone": "1-844-844-6638",
-        "email": "info@lackawannagolfcarts.com",
+        "email": "info@schuylkillgolfcarts.com",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Jim Thorpe",
+          "addressLocality": "Pottsville",
           "addressRegion": "PA",
           "addressCountry": "US"
         },
         "logo": {
           "@type": "ImageObject",
-          "url": "https://lackawannagolfcarts.com/logo.png"
+          "url": "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png"
         }
       },
       "areaServed": {
@@ -52,7 +52,7 @@ export default function ServiceSchema({
       },
       "availableChannel": availableChannel.map(channel => ({
         "@type": "ServiceChannel",
-        "serviceUrl": channel === "https://schema.org/OnlineChannel" ? "https://lackawannagolfcarts.com" : undefined,
+        "serviceUrl": channel === "https://schema.org/OnlineChannel" ? "https://schuylkillgolfcarts.com" : undefined,
         "serviceSmsNumber": channel === "https://schema.org/InStoreChannel" ? "1-844-844-6638" : undefined
       })),
       ...(offers.length > 0 && {

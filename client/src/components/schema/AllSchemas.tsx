@@ -605,9 +605,9 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
       
       {/* Always include main company image */}
       <ImageObjectSchema
-        url="/logo.png"
-        name="Lackawanna County Golf Carts Logo"
-        description="Lackawanna County Golf Carts company logo featuring professional golf cart branding"
+        url="/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png"
+        name="Schuylkill Golf Carts Logo"
+        description="Schuylkill Golf Carts company logo featuring professional golf cart branding"
         width={400}
         height={400}
       />
@@ -628,8 +628,8 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
               endDate={event.endDate}
               location={event.location}
               organizer={{
-                name: "Lackawanna County Golf Carts",
-                url: "https://lackawannagolfcarts.com"
+                name: "Schuylkill Golf Carts",
+                url: "https://schuylkillgolfcarts.com"
               }}
             />
           ))}
@@ -639,7 +639,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
       {pageType === "brand" && brandName && (
         <BrandSchema
           name={brandName}
-          description={brandDescription || `${brandName} electric golf carts available at Lackawanna County Golf Carts`}
+          description={brandDescription || `${brandName} electric golf carts available at Schuylkill Golf Carts`}
           url={url}
           logo={brandLogo}
           manufacturer={brandName}
@@ -650,7 +650,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
       {pageType === "home" && (
         <>
           <HowToSchema
-            name="How to Buy a Golf Cart from Lackawanna County Golf Carts"
+            name="How to Buy a Golf Cart from Schuylkill Golf Carts"
             description="Step-by-step guide to purchasing your perfect electric golf cart"
             steps={[
               {

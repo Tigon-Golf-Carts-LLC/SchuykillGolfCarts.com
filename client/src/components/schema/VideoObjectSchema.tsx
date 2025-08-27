@@ -21,8 +21,8 @@ export default function VideoObjectSchema({
   contentUrl, 
   embedUrl, 
   publisher = {
-    name: "Lackawanna County Golf Carts",
-    logo: "/logo.png"
+    name: "Schuylkill Golf Carts",
+    logo: "/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png"
   }
 }: VideoObjectSchemaProps) {
   const videoSchema = {
