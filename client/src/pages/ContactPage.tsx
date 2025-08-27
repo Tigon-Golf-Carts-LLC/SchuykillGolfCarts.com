@@ -74,31 +74,31 @@ export default function ContactPage() {
   const contactInfo = [
     {
       icon: MapPin,
-      label: "Delaware Golf Carts - Main Location",
-      value: "123 Golf Cart Lane, Delaware 19971",
+      label: "Schuylkill Golf Carts - Main Location",
+      value: "123 Golf Cart Lane, Pottsville, PA 17901",
       phone: "1-844-844-6638",
     },
     {
       icon: MapPin,
-      label: "Delaware Statewide Service Area",
-      value: "Serving all Delaware counties and municipalities",
+      label: "Schuylkill County Service Area",
+      value: "Serving all Schuylkill County municipalities",
       phone: "1-844-844-6638",
     },
     {
       icon: Phone,
-      label: "Delaware Main Line",
+      label: "Schuylkill County Main Line",
       value: "1-844-844-6638",
     },
     {
       icon: Mail,
       label: "Email",
-      value: "info@delawaregolfcarts.com",
+      value: "info@schuylkillgolfcarts.com",
     },
     {
       icon: Globe,
       label: "Website",
-      value: "delawaregolfcarts.com",
-      link: "https://delawaregolfcarts.com",
+      value: "schuylkillgolfcarts.com",
+      link: "https://schuylkillgolfcarts.com",
     },
   ];
 
@@ -111,10 +111,10 @@ export default function ContactPage() {
   return (
     <>
       <SEOHead 
-        title="Contact Delaware Golf Carts - Sales & Service"
-        description="Contact Delaware Golf Carts for sales, service, and support throughout all Delaware counties. Main: 1-844-844-6638. Serving Wilmington, Dover, Rehoboth Beach, and all Delaware communities."
+        title="Contact Schuylkill Golf Carts - Sales & Service"
+        description="Contact Schuylkill Golf Carts for sales, service, and support throughout all Schuylkill County municipalities. Main: 1-844-844-6638. Serving Pottsville, Tamaqua, Saint Clair, and all Pennsylvania communities."
         keywords="contact Delaware golf carts, golf cart sales Delaware, Delaware golf cart service, Delaware showroom"
-        canonicalUrl="https://delawaregolfcarts.com/contact"
+        canonicalUrl="https://schuylkillgolfcarts.com/contact"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
         ogType="website"
       />
@@ -124,11 +124,11 @@ export default function ContactPage() {
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("contact")}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-5xl font-bold mb-6">
-              Contact Delaware Golf Carts
+              Contact Schuylkill Golf Carts
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
-              Get in touch with our team for sales, service, and support throughout all Delaware counties. 
-              Serving from Wilmington to Rehoboth Beach. Call us today.
+              Get in touch with our team for sales, service, and support throughout all Schuylkill County municipalities. 
+              Serving from Pottsville to Tamaqua. Call us today.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-844-6638">

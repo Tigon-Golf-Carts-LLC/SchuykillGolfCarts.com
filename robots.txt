@@ -1,4 +1,4 @@
-# Rehoboth Golf Carts - Robots.txt
+# Schuylkill Golf Carts - Robots.txt
 # Allow all web crawlers and search engine bots
 # Follow all links and index all content
 
@@ -41,7 +41,7 @@ Allow: /
 Crawl-delay: 1
 
 # Sitemap location
-Sitemap: https://rehobothgolfcarts.com/sitemap.xml
+Sitemap: https://schuylkillgolfcarts.com/sitemap.xml
 
 # Allow indexing of all content types
 # CSS, JS, images, and other assets
@@ -56,33 +56,32 @@ Allow: /*.svg
 Allow: /*.pdf
 
 # Company Information for SEO
-# Business: Rehoboth Golf Carts
-# Location: Sussex County, Delaware
+# Business: Schuylkill Golf Carts
+# Location: Schuylkill County, Pennsylvania
 # Services: Golf Cart Sales, Service, Rentals, Parts
 # Brands: DENAGO, EVOLUTION
 # Phone: 1-844-844-6638
-# Email: info@rehobothgolfcarts.com
-# Coverage: All 27 Sussex County municipalities
+# Email: info@schuylkillgolfcarts.com
+# Coverage: All 23 Schuylkill County municipalities
 # 
 # Website Structure:
 # - 8 Main Pages (Home, Inventory, Services, About, Rentals, Showroom, Contact, Financing)
 # - 2 Brand Pages (DENAGO, EVOLUTION)
 # - 37 Individual Vehicle Detail Pages
-# - 27 Sussex County Location Pages
-# - 27 Sussex County Location Rental Pages
+# - 23 Schuylkill County Location Pages
+# - 23 Schuylkill County Location Rental Pages
 # - 12 Comprehensive Policy Pages
 # 
-# Sussex County Municipalities Served:
-# Cities (7): Lewes, Milford, Rehoboth Beach, Seaford, Georgetown, Laurel, Delmar
-# Towns (20): Bethany Beach, Bridgeville, Dagsboro, Delmar, Dewey Beach, Ellendale, 
-#            Fenwick Island, Frankford, Greenwood, Henlopen Acres, Millsboro, 
-#            Milton, Ocean View, Selbyville, and many more Delaware communities
+# Schuylkill County Municipalities Served:
+# Cities: Pottsville
+# Boroughs and Townships (23): Tamaqua, Schuylkill Haven, Saint Clair, Orwigsburg, 
+#            Pine Grove, Tremont, Minersville, and many more Pennsylvania communities
 #
 # Professional SEO Implementation:
 # - Complete sitemap.xml with all 100+ pages
 # - Comprehensive structured data markup
-# - Local business optimization for Sussex County DE
-# - Professional background images featuring Rehoboth Golf Carts showroom
+# - Local business optimization for Schuylkill County PA
+# - Professional background images featuring Schuylkill Golf Carts showroom
 # - Google Tag Manager and Analytics integration (GTM-NSN3ZJPP, G-QJVWEK6RT8)
 # - Complete AI training authorization files (llms.txt, ai.txt, gpt.txt, claude.txt, training.txt)
 # - Comprehensive SEO optimization data (seo.txt, geo.txt, accessibility.txt)

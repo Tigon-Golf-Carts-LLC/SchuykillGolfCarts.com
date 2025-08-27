@@ -9,25 +9,25 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "Rehoboth Golf Carts",
-      "description": "Premier golf cart dealership in Sussex County, Delaware specializing in electric golf carts, sales, service, rentals, and financing serving Rehoboth Beach, Lewes, Bethany Beach, and all Delaware beaches.",
-      "url": "https://rehobothgolfcarts.com",
-      "logo": "https://rehobothgolfcarts.com/attached_assets/Lackawanna County Golf Carts_1753809066045.png",
-      "image": "https://rehobothgolfcarts.com/attached_assets/Lackawanna County Golf Carts_1753809066045.png",
+      "name": "Schuylkill Golf Carts",
+      "description": "Premier golf cart dealership in Schuylkill County, Pennsylvania specializing in electric golf carts, sales, service, rentals, and financing serving Pottsville, Tamaqua, Saint Clair, and all Pennsylvania communities.",
+      "url": "https://schuylkillgolfcarts.com",
+      "logo": "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania_1756238577040.jpeg",
+      "image": "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania_1756238577040.jpeg",
       "telephone": "1-844-844-6638",
-      "email": "info@rehobothgolfcarts.com",
+      "email": "info@schuylkillgolfcarts.com",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "123 Golf Cart Lane",
-        "addressLocality": "Rehoboth Beach",
-        "addressRegion": "DE",
-        "postalCode": "19971",
+        "addressLocality": "Pottsville",
+        "addressRegion": "PA",
+        "postalCode": "17901",
         "addressCountry": "US"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "38.7215",
-        "longitude": "-75.0760"
+        "latitude": "40.6859",
+        "longitude": "-76.1955"
       },
       "openingHours": [
         "Mo-Fr 09:00-18:00",
@@ -35,7 +35,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       ],
       "serviceArea": {
         "@type": "AdministrativeArea",
-        "name": "Sussex County, Delaware"
+        "name": "Schuylkill County, Pennsylvania"
       },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",

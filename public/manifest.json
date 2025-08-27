@@ -1,7 +1,7 @@
 {
-  "name": "Delaware Golf Carts",
-  "short_name": "Delaware Golf Carts",
-  "description": "Delaware's premier electric golf cart dealership. DENAGO & Evolution vehicles, sales, service, rentals statewide.",
+  "name": "Schuylkill Golf Carts",
+  "short_name": "Schuylkill Golf Carts",
+  "description": "Pennsylvania's premier electric golf cart dealership. DENAGO & Evolution vehicles, sales, service, rentals throughout Schuylkill County.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0e2e55",
@@ -13,34 +13,34 @@
   
   "icons": [
     {
-      "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+      "src": "/attached_assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania_1756238577040.jpeg",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+      "src": "/attached_assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania_1756238577040.jpeg",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+      "src": "/attached_assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania_1756238577040.jpeg",
       "sizes": "144x144",
       "type": "image/png"
     },
     {
-      "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+      "src": "/attached_assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania_1756238577040.jpeg",
       "sizes": "96x96",
       "type": "image/png"
     },
     {
-      "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+      "src": "/attached_assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania_1756238577040.jpeg",
       "sizes": "72x72",
       "type": "image/png"
     },
     {
-      "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+      "src": "/attached_assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania_1756238577040.jpeg",
       "sizes": "48x48",
       "type": "image/png"
     }
@@ -54,7 +54,7 @@
       "url": "/inventory",
       "icons": [
         {
-          "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+          "src": "/attached_assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania_1756238577040.jpeg",
           "sizes": "96x96"
         }
       ]
@@ -62,11 +62,11 @@
     {
       "name": "Visit Showroom",
       "short_name": "Showroom",
-      "description": "Find our Dover, DE showroom location and contact information",
+      "description": "Find our Pottsville, PA showroom location and contact information",
       "url": "/showroom",
       "icons": [
         {
-          "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+          "src": "/attached_assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania_1756238577040.jpeg",
           "sizes": "96x96"
         }
       ]
@@ -74,11 +74,11 @@
     {
       "name": "Golf Cart Rentals",
       "short_name": "Rentals",
-      "description": "Rent golf carts for Delaware beach destinations",
+      "description": "Rent golf carts for Schuylkill County locations",
       "url": "/rentals",
       "icons": [
         {
-          "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+          "src": "/attached_assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania_1756238577040.jpeg",
           "sizes": "96x96"
         }
       ]
@@ -90,7 +90,7 @@
       "url": "/contact",
       "icons": [
         {
-          "src": "/attached_assets/Rehoboth Golf Carts transparent_1755544314824.png",
+          "src": "/attached_assets/Schuylkill Golf Carts - Golf Carts In Schuylkill County Pennsylvania_1756238577040.jpeg",
           "sizes": "96x96"
         }
       ]
@@ -118,8 +118,8 @@
   },
   
   "scope_extensions": [
-    {"origin": "https://www.rehobothgolfcarts.com"},
-    {"origin": "https://rehobothgolfcarts.com"}
+    {"origin": "https://www.schuylkillgolfcarts.com"},
+    {"origin": "https://schuylkillgolfcarts.com"}
   ],
   
   "protocol_handlers": [
@@ -145,7 +145,7 @@
       "sizes": "1920x1080",
       "type": "image/jpeg",
       "form_factor": "wide",
-      "label": "Delaware Golf Carts Showroom"
+      "label": "Schuylkill Golf Carts Showroom"
     },
     {
       "src": "/attached_assets/a-photograph-of-a-modern-golf-cart-deale_BmkjJPKgRKmt_qykvK10yQ_qUKFPYosR52Nhi9vhPGJ5A_1755541056711.jpeg",

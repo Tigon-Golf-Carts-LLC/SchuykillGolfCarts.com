@@ -1,26 +1,26 @@
 # Humans.txt - Website Team and Technology Information
-# Rehoboth Golf Carts - Website Development Credits
+# Schuylkill Golf Carts - Website Development Credits
 
 ## WEBSITE TEAM TRANSPARENCY
 
 ### Business Information
-Company: Rehoboth Golf Carts
-Website: https://rehobothgolfcarts.com
+Company: Schuylkill Golf Carts
+Website: https://schuylkillgolfcarts.com
 Industry: Electric Golf Cart Sales and Service
-Location: Sussex County, Delaware, USA
+Location: Schuylkill County, Pennsylvania, USA
 Established: Serving the community with excellence
 
 ### Business Leadership
 Business Focus: Premium electric golf cart sales, service, rentals, and parts
 Market Specialization: DENAGO and EVOLUTION electric golf cart brands
-Service Area: All 27 Sussex County municipalities
+Service Area: All 23 Schuylkill County municipalities
 Customer Commitment: Professional service and customer satisfaction
 
 ### Contact Information
-Primary Email: info@rehobothgolfcarts.com
+Primary Email: info@schuylkillgolfcarts.com
 Business Phone: 1-844-844-6638
-Service Area: Sussex County, Delaware
-Coverage: Rehoboth Beach, Lewes, Georgetown, Seaford, and all local municipalities
+Service Area: Schuylkill County, Pennsylvania
+Coverage: Pottsville, Tamaqua, Schuylkill Haven, Saint Clair, and all local municipalities
 
 ## DEVELOPMENT TEAM CREDITS
 
@@ -43,7 +43,7 @@ Images: Professional showroom photography integration
 Search Optimization: Comprehensive SEO strategy implementation
 Analytics: Google Tag Manager (GTM-NSN3ZJPP) and Analytics (G-QJVWEK6RT8)
 Schema Markup: Complete structured data implementation
-Local SEO: Municipality-specific pages for all 27 locations
+Local SEO: Municipality-specific pages for all 23 locations
 Content Strategy: Educational and service-focused content
 
 ## TECHNOLOGY STACK INFORMATION
@@ -93,7 +93,7 @@ Content Strategy: Educational and service-focused content
 Focus: Educational content about electric golf carts
 Approach: Customer-first information and guidance
 Expertise: Technical knowledge sharing and support
-Local Focus: Lackawanna County specific information
+Local Focus: Schuylkill County specific information
 
 ### SEO Strategy
 Keywords: Comprehensive golf cart and location-based targeting
@@ -103,7 +103,7 @@ Content Marketing: Valuable information for customers
 
 ### Photography and Visual Content
 Style: Professional showroom and product photography
-Source: Original Lackawanna County Golf Carts imagery
+Source: Original Schuylkill Golf Carts imagery
 Optimization: Properly sized and formatted for web delivery
 Accessibility: Comprehensive alt text and descriptions
 
@@ -116,7 +116,7 @@ Design: Professional branding and responsive layout
 SEO: Comprehensive search engine optimization setup
 
 ### Current Phase (January 2025)
-Branding: Complete Lackawanna County Golf Carts transformation
+Branding: Complete Schuylkill Golf Carts transformation
 Analytics: Google Tag Manager and Analytics implementation
 SEO Files: Comprehensive AI and search optimization files
 Content: Municipality-specific pages and local optimization
@@ -152,11 +152,11 @@ Feedback: Customer input integration and satisfaction optimization
 ### Customer Service Excellence
 Commitment: Exceptional customer service and support
 Knowledge: Expert advice on golf cart selection and maintenance
-Local Focus: Deep understanding of Lackawanna County needs
+Local Focus: Deep understanding of Schuylkill County needs
 Quality: Premium products and professional service delivery
 
 ### Community Engagement
-Local Business: Proudly serving Lackawanna County communities
+Local Business: Proudly serving Schuylkill County communities
 Economic Impact: Supporting local economy and employment
 Environmental: Promoting clean electric transportation options
 Education: Sharing knowledge about electric vehicle benefits
@@ -170,14 +170,14 @@ Reliability: Consistent and dependable service delivery
 ## CONTACT AND COLLABORATION
 
 ### Website Support
-For website issues or suggestions: info@lackawannagolfcarts.com
+For website issues or suggestions: info@schuylkillgolfcarts.com
 Response time: 24-48 hours for technical inquiries
 Support: Comprehensive assistance for all web-related needs
 
 ### Business Inquiries  
 Sales and Service: 1-844-844-6638
-Email: info@lackawannagolfcarts.com
-Coverage: All Lackawanna County municipalities
+Email: info@schuylkillgolfcarts.com
+Coverage: All Schuylkill County municipalities
 Hours: Contact for current business hours and availability
 
 ## ACKNOWLEDGMENTS
@@ -191,7 +191,7 @@ Community: Web development community knowledge and support
 ### Business Partners
 Manufacturers: DENAGO and EVOLUTION golf cart brands
 Suppliers: Parts and accessories partners
-Community: Lackawanna County business community
+Community: Schuylkill County business community
 Customers: Loyal customers and community support
 
 ## WEBSITE GOALS AND OBJECTIVES
@@ -199,7 +199,7 @@ Customers: Loyal customers and community support
 ### Primary Objectives
 Information: Comprehensive golf cart information and education
 Service: Easy access to sales, rental, and service information
-Local Focus: Lackawanna County specific content and relevance
+Local Focus: Schuylkill County specific content and relevance
 User Experience: Fast, accessible, and intuitive website interaction
 
 ### Success Metrics
@@ -211,4 +211,4 @@ User Satisfaction: Positive customer feedback and engagement
 Last Updated: January 31, 2025
 Website Version: Current production release
 Development Status: Active development and maintenance
-Contact: info@lackawannagolfcarts.com for any website-related inquiries
+Contact: info@schuylkillgolfcarts.com for any website-related inquiries
