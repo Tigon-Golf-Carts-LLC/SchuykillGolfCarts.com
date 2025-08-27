@@ -22,7 +22,7 @@ export default function VideoObjectSchema({
   embedUrl, 
   publisher = {
     name: "Schuylkill Golf Carts",
-    logo: "/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png"
+    logo: "/attached_assets/Schuylkill Golf Carts (1)_1756302423656.png"
   }
 }: VideoObjectSchemaProps) {
   const videoSchema = {

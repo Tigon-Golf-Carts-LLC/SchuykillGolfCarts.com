@@ -16,7 +16,7 @@ export default function SEOHead({
   keywords = "golf carts, Schuylkill County, electric golf carts, golf cart sales, golf cart service, Pottsville golf carts, Pennsylvania golf carts", 
   canonicalUrl,
   townName,
-  ogImage = "/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png",
+  ogImage = "/attached_assets/Schuylkill Golf Carts (1)_1756302423656.png",
   ogType = "website"
 }: SEOHeadProps) {
   useEffect(() => {
@@ -61,12 +61,12 @@ export default function SEOHead({
     // Set favicon
     const existingFavicon = document.querySelector('link[rel="icon"]');
     if (existingFavicon) {
-      existingFavicon.setAttribute("href", "/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png");
+      existingFavicon.setAttribute("href", "/attached_assets/Schuylkill Golf Carts (1)_1756302423656.png");
     } else {
       const favicon = document.createElement("link");
       favicon.rel = "icon";
       favicon.type = "image/png";
-      favicon.href = "/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png";
+      favicon.href = "/attached_assets/Schuylkill Golf Carts (1)_1756302423656.png";
       document.head.appendChild(favicon);
     }
 

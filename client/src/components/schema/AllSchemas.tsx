@@ -605,7 +605,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
       
       {/* Always include main company image */}
       <ImageObjectSchema
-        url="/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png"
+        url="/attached_assets/Schuylkill Golf Carts (1)_1756302423656.png"
         name="Schuylkill Golf Carts Logo"
         description="Schuylkill Golf Carts company logo featuring professional golf cart branding"
         width={400}

@@ -22,8 +22,8 @@ export default function LocationSchema({
       "name": `Schuylkill Golf Carts - ${municipalityName} ${municipalityType}`,
       "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, Pennsylvania. Premium DENAGO and Evolution electric golf carts available.`,
       "url": `https://schuylkillgolfcarts.com/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-${municipalityType.toLowerCase()}-golf-carts`,
-      "logo": "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png",
-      "image": "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png",
+      "logo": "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts (1)_1756302423656.png",
+      "image": "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts (1)_1756302423656.png",
       "telephone": "1-844-844-6638",
       "email": "info@schuylkillgolfcarts.com",
       "address": {

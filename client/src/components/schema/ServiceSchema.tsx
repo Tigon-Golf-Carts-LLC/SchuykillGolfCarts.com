@@ -43,7 +43,7 @@ export default function ServiceSchema({
         },
         "logo": {
           "@type": "ImageObject",
-          "url": "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png"
+          "url": "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts (1)_1756302423656.png"
         }
       },
       "areaServed": {
