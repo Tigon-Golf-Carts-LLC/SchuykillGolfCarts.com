@@ -19,9 +19,9 @@ export const generateOrganizationSchema = () => ({
   "alternateName": "SGC",
   "description": "Premier golf cart dealer in Schuylkill County, Pennsylvania specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
   "url": "https://schuylkillgolfcarts.com",
-  "logo": "https://schuylkillgolfcarts.com/attached_assets/Delaware Golf Carts_1756222749921.png",
+  "logo": "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts_1756301680174.png",
   "image": [
-    "https://schuylkillgolfcarts.com/attached_assets/Delaware Golf Carts_1756222749921.png",
+    "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts_1756301680174.png",
     "https://schuylkillgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
   ],
   "telephone": "1-844-844-6638",
