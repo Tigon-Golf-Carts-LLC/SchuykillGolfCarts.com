@@ -6,7 +6,7 @@ export default function EthicsPolicyPage() {
     <>
       <SEOHead 
         title="Ethics Policy | Schuylkill Golf Carts"
-        description="Learn about Schuylkill Golf Carts' code of ethics and business conduct standards for employees, customers, and partners in Pennsylvania."
+        description="Learn about Schuylkill Golf Carts' code of ethics and business conduct standards for employees, customers, and partners in Pennsylvania. Call 1-844-844-6638."
         keywords="ethics policy, business ethics, Schuylkill golf carts, code of conduct Pennsylvania"
       />
       
@@ -26,7 +26,7 @@ export default function EthicsPolicyPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white rounded-lg shadow-lg p-8">
             <div className="text-center mb-8">
-              <h1 className="text-3xl font-bold text-theme-primary mb-4">Code of Ethics & Business Conduct</h1>
+              <h2 className="text-3xl font-bold text-theme-primary mb-4">Code of Ethics & Business Conduct</h2>
               <p className="text-gray-600">Effective Date: January 23, 2025</p>
             </div>
 

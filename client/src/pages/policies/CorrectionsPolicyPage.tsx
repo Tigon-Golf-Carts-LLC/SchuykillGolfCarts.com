@@ -6,7 +6,7 @@ export default function CorrectionsPolicyPage() {
     <>
       <SEOHead 
         title="Corrections Policy | Schuylkill Golf Carts"
-        description="Learn about Schuylkill Golf Carts' commitment to accuracy and our process for handling corrections to published content and information."
+        description="Learn about Schuylkill Golf Carts' commitment to accuracy and our process for handling corrections to published content and information. Call 1-844-844-6638."
         keywords="corrections policy, content accuracy, Schuylkill golf carts, information corrections"
       />
       
@@ -26,7 +26,7 @@ export default function CorrectionsPolicyPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white rounded-lg shadow-lg p-8">
             <div className="text-center mb-8">
-              <h1 className="text-3xl font-bold text-theme-primary mb-4">Corrections Policy</h1>
+              <h2 className="text-3xl font-bold text-theme-primary mb-4">Corrections Policy</h2>
               <p className="text-gray-600">Effective Date: January 23, 2025</p>
             </div>
 

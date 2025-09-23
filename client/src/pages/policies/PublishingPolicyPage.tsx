@@ -5,9 +5,9 @@ export default function PublishingPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Publishing Policy | Lackawanna County Golf Carts"
-        description="Learn about Lackawanna County Golf Carts' content publishing standards, guidelines for user-generated content, and editorial policies for our Pennsylvania website."
-        keywords="publishing policy, content policy, Lackawanna County golf carts, editorial guidelines"
+        title="Publishing Policy"
+        description="Learn about Schuylkill Golf Carts' content publishing standards, guidelines for user-generated content, and editorial policies for our Pennsylvania website. Call 1-844-844-6638."
+        keywords="publishing policy, content policy, Schuylkill County golf carts, editorial guidelines"
       />
       
       {/* Hero Section */}
@@ -26,14 +26,14 @@ export default function PublishingPolicyPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white rounded-lg shadow-lg p-8">
             <div className="text-center mb-8">
-              <h1 className="text-3xl font-bold text-theme-primary mb-4">Publishing Policy</h1>
+              <h2 className="text-3xl font-bold text-theme-primary mb-4">Publishing Policy</h2>
               <p className="text-gray-600">Effective Date: January 23, 2025</p>
             </div>
 
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Content Publishing Standards</h2>
               <p className="mb-6">
-                Lackawanna County Golf Carts maintains high standards for all content published on our website, 
+                Schuylkill Golf Carts maintains high standards for all content published on our website, 
                 social media channels, and marketing materials. This policy ensures accuracy, professionalism, 
                 and compliance with Pennsylvania business regulations.
               </p>

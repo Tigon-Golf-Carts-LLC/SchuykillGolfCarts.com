@@ -39,8 +39,8 @@ export default function ShowroomPage() {
   return (
     <>
       <SEOHead 
-        title="Schuylkill Golf Carts Showroom | Premier Pennsylvania Golf Cart Dealer"
-        description="Visit Schuylkill Golf Carts, Pennsylvania's premier golf cart showroom. Complete DENAGO and EVOLUTION lineup serving all Schuylkill County municipalities from Pottsville to Tamaqua."
+        title="Schuylkill Golf Carts Pennsylvania Showroom"
+        description="Visit Schuylkill Golf Carts, Pennsylvania's premier golf cart showroom with complete DENAGO and EVOLUTION lineup serving all Schuylkill County. Call 1-844-844-6638."
         keywords="Schuylkill golf carts showroom, golf cart dealership Pennsylvania, DENAGO EVOLUTION Schuylkill County, Pennsylvania golf cart sales, Pottsville"
         canonicalUrl="https://schuylkillgolfcarts.com/showroom"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_7zUe5Lu4Q5y7tCLWthTNUg_X4G12-7lSBK0VDHDYkTBEA_1753809417448.png"

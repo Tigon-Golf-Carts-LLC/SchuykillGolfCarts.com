@@ -5,9 +5,9 @@ export default function StoragePolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Storage Policy | Lackawanna County Golf Carts"
-        description="Learn about golf cart storage services and policies at Lackawanna County Golf Carts. Seasonal storage, maintenance, and security information for Pennsylvania customers."
-        keywords="golf cart storage, storage policy, Lackawanna County storage, Pennsylvania golf cart storage"
+        title="Storage Policy"
+        description="Learn about golf cart storage services and policies at Schuylkill Golf Carts with seasonal storage, maintenance, and security for Pennsylvania customers. Call 1-844-844-6638."
+        keywords="golf cart storage, storage policy, Schuylkill County storage, Pennsylvania golf cart storage"
       />
       
       {/* Hero Section */}
@@ -26,14 +26,14 @@ export default function StoragePolicyPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white rounded-lg shadow-lg p-8">
             <div className="text-center mb-8">
-              <h1 className="text-3xl font-bold text-theme-primary mb-4">Golf Cart Storage Policy</h1>
+              <h2 className="text-3xl font-bold text-theme-primary mb-4">Golf Cart Storage Policy</h2>
               <p className="text-gray-600">Effective Date: January 23, 2025</p>
             </div>
 
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Storage Services Overview</h2>
               <p className="mb-6">
-                Lackawanna County Golf Carts provides secure, climate-controlled storage services for golf carts 
+                Schuylkill Golf Carts provides secure, climate-controlled storage services for golf carts 
                 at our Pennsylvania facilities. Our storage policy ensures the protection and maintenance 
                 of your investment during storage periods.
               </p>

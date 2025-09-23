@@ -5,9 +5,9 @@ export default function StaffingReportPage() {
   return (
     <>
       <SEOHead 
-        title="Staffing Report | Lackawanna County Golf Carts"
-        description="Learn about Lackawanna County Golf Carts' staffing structure, employment practices, and workforce development in Pennsylvania."
-        keywords="staffing report, employment, Lackawanna County golf carts, workforce Pennsylvania"
+        title="Staffing Report"
+        description="Learn about Schuylkill Golf Carts' staffing structure, employment practices, and workforce development in Pennsylvania. Call 1-844-844-6638."
+        keywords="staffing report, employment, Schuylkill County golf carts, workforce Pennsylvania"
       />
       
       {/* Hero Section */}
@@ -26,14 +26,14 @@ export default function StaffingReportPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white rounded-lg shadow-lg p-8">
             <div className="text-center mb-8">
-              <h1 className="text-3xl font-bold text-theme-primary mb-4">Annual Staffing Report</h1>
+              <h2 className="text-3xl font-bold text-theme-primary mb-4">Annual Staffing Report</h2>
               <p className="text-gray-600">Reporting Period: January 1, 2024 - December 31, 2024</p>
             </div>
 
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Executive Summary</h2>
               <p className="mb-6">
-                Lackawanna County Golf Carts maintains a dedicated workforce committed to providing 
+                Schuylkill Golf Carts maintains a dedicated workforce committed to providing 
                 exceptional golf cart sales, rental, and service throughout Pennsylvania. This 
                 annual staffing report provides transparency on our employment practices, 
                 workforce composition, and professional development initiatives.

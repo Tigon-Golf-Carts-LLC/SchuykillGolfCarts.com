@@ -5,8 +5,8 @@ export default function DiversityPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Diversity Policy | Schuylkill Golf Carts"
-        description="Learn about Schuylkill Golf Carts' commitment to diversity, equity, and inclusion in our Pennsylvania workplace and customer service practices."
+        title="Diversity & Inclusion Policy"
+        description="Learn about Schuylkill Golf Carts' commitment to diversity, equity, and inclusion in our Pennsylvania workplace and customer service practices. Call 1-844-844-6638."
         keywords="diversity policy, equity inclusion, Schuylkill golf carts, workplace diversity Pennsylvania"
       />
       
@@ -26,7 +26,7 @@ export default function DiversityPolicyPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white rounded-lg shadow-lg p-8">
             <div className="text-center mb-8">
-              <h1 className="text-3xl font-bold text-theme-primary mb-4">Diversity, Equity & Inclusion Policy</h1>
+              <h2 className="text-3xl font-bold text-theme-primary mb-4">Diversity, Equity & Inclusion Policy</h2>
               <p className="text-gray-600">Effective Date: January 23, 2025</p>
             </div>
 

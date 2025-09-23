@@ -5,9 +5,9 @@ export default function FeedbackPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Feedback Policy | Lackawanna County Golf Carts"
-        description="Learn how to provide feedback to Lackawanna County Golf Carts. Our commitment to customer feedback, review process, and continuous improvement in Pennsylvania."
-        keywords="feedback policy, customer feedback, Lackawanna County golf carts, customer service policy"
+        title="Feedback Policy"
+        description="Learn how to provide feedback to Schuylkill Golf Carts with our commitment to customer feedback and continuous improvement in Pennsylvania. Call 1-844-844-6638."
+        keywords="feedback policy, customer feedback, Schuylkill County golf carts, customer service policy"
       />
       
       {/* Hero Section */}
@@ -26,14 +26,14 @@ export default function FeedbackPolicyPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white rounded-lg shadow-lg p-8">
             <div className="text-center mb-8">
-              <h1 className="text-3xl font-bold text-theme-primary mb-4">Customer Feedback Policy</h1>
+              <h2 className="text-3xl font-bold text-theme-primary mb-4">Customer Feedback Policy</h2>
               <p className="text-gray-600">Effective Date: January 23, 2025</p>
             </div>
 
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Our Commitment to Customer Feedback</h2>
               <p className="mb-6">
-                At Lackawanna County Golf Carts, we value every customer's voice. Your feedback drives our 
+                At Schuylkill Golf Carts, we value every customer's voice. Your feedback drives our 
                 continuous improvement efforts and helps us provide exceptional service throughout 
                 Pennsylvania. This policy outlines how we collect, process, and act on customer feedback.
               </p>
