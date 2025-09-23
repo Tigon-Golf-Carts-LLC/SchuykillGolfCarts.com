@@ -98,6 +98,9 @@ export default function SEOHead({
     updateOGTag("og:description", description);
     updateOGTag("og:type", ogType);
     updateOGTag("og:image", `https://schuylkillgolfcarts.com${ogImage}`);
+    updateOGTag("og:image:width", "1200");
+    updateOGTag("og:image:height", "630");
+    updateOGTag("og:image:type", "image/jpeg");
     updateOGTag("og:site_name", "Schuylkill Golf Carts");
     updateOGTag("og:locale", "en_US");
     if (canonicalUrl) {
@@ -121,6 +124,8 @@ export default function SEOHead({
     updateTwitterTag("twitter:title", title);
     updateTwitterTag("twitter:description", description);
     updateTwitterTag("twitter:image", `https://schuylkillgolfcarts.com${ogImage}`);
+    updateTwitterTag("twitter:image:width", "1200");
+    updateTwitterTag("twitter:image:height", "630");
     updateTwitterTag("twitter:site", "@schuylkillgolfcarts");
     updateTwitterTag("twitter:creator", "@schuylkillgolfcarts");
 
@@ -129,25 +134,25 @@ export default function SEOHead({
       const structuredData = {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
-        "name": `Delaware Golf Carts - ${townName}`,
+        "name": `Schuylkill Golf Carts - ${townName}`,
         "description": description,
         "address": {
           "@type": "PostalAddress",
           "addressLocality": townName,
-          "addressRegion": "DE",
+          "addressRegion": "PA",
           "addressCountry": "US"
         },
         "telephone": "1-844-844-6638",
-        "email": "info@delawaregolfcarts.com",
+        "email": "info@schuylkillgolfcarts.com",
         "url": canonicalUrl,
-        "logo": "https://delawaregolfcarts.com/attached_assets/Delaware Golf Carts (1)_1756223019614.png",
-        "image": `https://delawaregolfcarts.com${ogImage}`,
+        "logo": "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts (1)_1756302423656.png",
+        "image": `https://schuylkillgolfcarts.com${ogImage}`,
         "serviceArea": {
           "@type": "GeoCircle",
           "geoMidpoint": {
             "@type": "GeoCoordinates",
-            "latitude": "39.1612",
-            "longitude": "-75.5264"
+            "latitude": "40.6859",
+            "longitude": "-76.1955"
           },
           "geoRadius": "50000"
         },
@@ -201,8 +206,8 @@ export default function SEOHead({
         },
         "priceRange": "$$",
         "sameAs": [
-          "https://www.facebook.com/delawaregolfcarts/",
-          "https://www.pinterest.com/delawaregolfcarts/"
+          "https://www.facebook.com/schuylkillgolfcarts/",
+          "https://www.pinterest.com/schuylkillgolfcarts/"
         ]
       };
 
