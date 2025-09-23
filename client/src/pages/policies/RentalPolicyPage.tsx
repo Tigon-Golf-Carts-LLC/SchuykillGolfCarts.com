@@ -5,9 +5,9 @@ export default function RentalPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Rental Policy | Lackawanna County Golf Carts"
-        description="Complete golf cart rental policy for Lackawanna County Golf Carts. Learn about rental requirements, responsibilities, insurance, and terms for Pennsylvania golf cart rentals."
-        keywords="rental policy, golf cart rental, Lackawanna County rentals, Pennsylvania golf cart rental policy"
+        title="Rental Policy"
+        description="Complete golf cart rental policy for Schuylkill Golf Carts with rental requirements, responsibilities, and terms for Pennsylvania golf cart rentals. Call 1-844-844-6638."
+        keywords="rental policy, golf cart rental, Schuylkill County rentals, Pennsylvania golf cart rental policy"
       />
       
       {/* Hero Section */}
@@ -17,7 +17,7 @@ export default function RentalPolicyPage() {
             Rental Policy
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Complete golf cart rental terms, requirements, and responsibilities for Lackawanna County, Pennsylvania.
+            Complete golf cart rental terms, requirements, and responsibilities for Schuylkill County, Pennsylvania.
           </p>
         </div>
       </section>
@@ -26,7 +26,7 @@ export default function RentalPolicyPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white rounded-lg shadow-lg p-8">
             <div className="text-center mb-8">
-              <h1 className="text-3xl font-bold text-theme-primary mb-4">Golf Cart Rental Policy</h1>
+              <h2 className="text-3xl font-bold text-theme-primary mb-4">Golf Cart Rental Policy</h2>
               <p className="text-gray-600">Effective Date: January 23, 2025</p>
             </div>
 

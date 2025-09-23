@@ -5,9 +5,9 @@ export default function ReturnPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Return Policy | Lackawanna County Golf Carts"
-        description="Learn about Lackawanna County Golf Carts return policy for golf cart purchases, accessories, and parts. Understand return conditions, timelines, and procedures."
-        keywords="return policy, golf cart returns, Lackawanna County golf carts, refund policy Pennsylvania"
+        title="Return Policy"
+        description="Learn about Schuylkill Golf Carts return policy for golf cart purchases, accessories, and parts with clear return conditions and procedures. Call 1-844-844-6638."
+        keywords="return policy, golf cart returns, Schuylkill County golf carts, refund policy Pennsylvania"
       />
       
       {/* Hero Section */}
@@ -17,7 +17,7 @@ export default function ReturnPolicyPage() {
             Return Policy
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Learn about our return policy for golf carts, parts, and accessories purchased from Lackawanna County Golf Carts.
+            Learn about our return policy for golf carts, parts, and accessories purchased from Schuylkill Golf Carts.
           </p>
         </div>
       </section>
@@ -26,14 +26,14 @@ export default function ReturnPolicyPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white rounded-lg shadow-lg p-8">
             <div className="text-center mb-8">
-              <h1 className="text-3xl font-bold text-theme-primary mb-4">Return Policy</h1>
+              <h2 className="text-3xl font-bold text-theme-primary mb-4">Return Policy</h2>
               <p className="text-gray-600">Effective Date: January 23, 2025</p>
             </div>
 
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">General Return Policy</h2>
               <p className="mb-6">
-                At Lackawanna County Golf Carts, we strive for complete customer satisfaction. This return policy 
+                At Schuylkill Golf Carts, we strive for complete customer satisfaction. This return policy 
                 outlines the conditions and procedures for returns on golf carts, parts, and accessories 
                 purchased from our Pennsylvania locations.
               </p>
