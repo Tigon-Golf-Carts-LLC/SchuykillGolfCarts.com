@@ -10,10 +10,10 @@ export default function EvolutionD6MaxGT4() {
   return (
     <>
       <SEOHead 
-        title="EVOLUTION® D6 MAX GT4 - Performance Golf Cart | Montgomery County Golf Carts"
-        description="Experience the EVOLUTION® D6 MAX GT4 with premium performance features and luxury appointments. High-performance electric golf cart for discerning drivers."
-        keywords="EVOLUTION D6 MAX GT4, performance golf cart, luxury electric vehicle, high performance, EVOLUTION dealer Montgomery County"
-        canonicalUrl="https://montcogolfcarts.com/vehicles/evolution-d6-max-gt4"
+        title="MAX GT4"
+        description="Experience the EVOLUTION® D6 MAX GT4 with premium performance features and luxury appointments as a high-performance electric golf cart. Call 1-844-844-6638."
+        keywords="EVOLUTION D6 MAX GT4, performance golf cart, luxury electric vehicle, high performance, EVOLUTION dealer Schuylkill County"
+        canonicalUrl="https://schuylkillgolfcarts.com/vehicles/evolution-d6-max-gt4"
         ogImage="/attached_assets/EVOLUTIOND6MAXGT4_1751893159004_1753135350620.jpg"
         ogType="product"
       />
