@@ -46,10 +46,10 @@ export default function NewInventoryPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Cart Inventory - New & Used | Rehoboth Golf Carts"
-        description="Browse our extensive inventory of new and used golf carts from top brands like DENAGO and EVOLUTION. Find the perfect electric vehicle for your needs in Sussex County, Delaware."
-        keywords="golf cart inventory, new golf carts, used golf carts, DENAGO, EVOLUTION, Sussex County golf carts, Delaware golf carts"
-        canonicalUrl="https://rehobothgolfcarts.com/inventory"
+        title="Golf Cart Inventory"
+        description="Browse our extensive inventory of premium electric golf carts from DENAGO and EVOLUTION with expert service and competitive pricing in Schuylkill County, Pennsylvania. Call 1-844-844-6638."
+        keywords="golf cart inventory, new golf carts, DENAGO, EVOLUTION, Schuylkill County golf carts, Pennsylvania golf carts"
+        canonicalUrl="https://schuylkillgolfcarts.com/inventory"
         ogImage="/attached_assets/a-photograph-of-a-bright-modern-golf-car_iofSws5mRiCxoMwQwuXw4A_Yv-NWBaTQQ6ofRhClJiiIw_1753454023367.png"
         ogType="website"
       />

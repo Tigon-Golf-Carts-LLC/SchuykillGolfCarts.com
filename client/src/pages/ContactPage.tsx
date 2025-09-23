@@ -111,9 +111,9 @@ export default function ContactPage() {
   return (
     <>
       <SEOHead 
-        title="Contact Schuylkill Golf Carts - Sales & Service"
-        description="Contact Schuylkill Golf Carts for sales, service, and support throughout all Schuylkill County municipalities. Main: 1-844-844-6638. Serving Pottsville, Tamaqua, Saint Clair, and all Pennsylvania communities."
-        keywords="contact Delaware golf carts, golf cart sales Delaware, Delaware golf cart service, Delaware showroom"
+        title="Contact Schuylkill Golf Carts"
+        description="Contact Schuylkill Golf Carts for sales, service, and support throughout all Schuylkill County municipalities serving Pottsville, Tamaqua, Saint Clair, and all Pennsylvania communities. Call 1-844-844-6638."
+        keywords="contact Schuylkill golf carts, golf cart sales Pennsylvania, Schuylkill golf cart service, Pennsylvania showroom"
         canonicalUrl="https://schuylkillgolfcarts.com/contact"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
         ogType="website"

@@ -4,8 +4,6 @@ import { Badge } from "@/components/ui/badge";
 import { Users, Award, Target, Heart, Phone, Mail, MapPin, Calendar } from "lucide-react";
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
-import { DELAWARE_MUNICIPALITIES_LIST, type Municipality } from "../data/allDelawareMunicipalities";
-import { DELAWARE_COUNTIES } from "../data/delawareCounties";
 import heroImage from "@assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
@@ -15,7 +13,7 @@ export default function NewAboutPage() {
       name: "Michael Thompson",
       role: "Owner & General Manager",
       experience: "15+ years in recreational vehicle sales",
-      description: "Passionate about providing all Delaware counties with the best golf cart experience throughout the First State."
+      description: "Passionate about providing all Schuylkill County with the best golf cart experience throughout Pennsylvania."
     },
     {
       name: "Sarah Martinez",
@@ -51,7 +49,7 @@ export default function NewAboutPage() {
     {
       icon: Target,
       title: "Local Focus",
-      description: "Proud to serve all Delaware counties with personalized, community-focused service."
+      description: "Proud to serve all Schuylkill County with personalized, community-focused service."
     },
     {
       icon: Heart,
@@ -63,10 +61,10 @@ export default function NewAboutPage() {
   return (
     <>
       <SEOHead 
-        title="About Delaware Golf Carts - Your Premier Delaware Golf Cart Dealer"
-        description="Learn about Delaware Golf Carts, Delaware's trusted golf cart dealer serving all Delaware counties with premium DENAGO and EVOLUTION vehicles since 2010."
-        keywords="Delaware golf carts, about us, golf cart dealer Delaware, DENAGO dealer, EVOLUTION dealer, New Castle Kent Sussex County"
-        canonicalUrl="https://delawaregolfcarts.com/about"
+        title="About Schuylkill Golf Carts"
+        description="Learn about Schuylkill Golf Carts, Schuylkill County's trusted golf cart dealer serving all Pennsylvania communities with premium DENAGO and EVOLUTION vehicles since 2010. Call 1-844-844-6638."
+        keywords="Schuylkill golf carts, about us, golf cart dealer Pennsylvania, DENAGO dealer, EVOLUTION dealer, Schuylkill County"
+        canonicalUrl="https://schuylkillgolfcarts.com/about"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
       />
@@ -76,12 +74,12 @@ export default function NewAboutPage() {
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat overflow-hidden" style={getHeroBackgroundStyle("about")}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-4xl md:text-6xl font-bold mb-6 drop-shadow-lg">
-              About Delaware Golf Carts
+              About Schuylkill Golf Carts
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto drop-shadow-md">
-              Since 2010, we've been Delaware's premier destination for premium golf carts, 
+              Since 2010, we've been Schuylkill County's premier destination for premium golf carts, 
               exceptional service, and unmatched customer care. Serving all municipalities 
-              across New Castle, Kent, and Sussex Counties with pride and professionalism.
+              across Pennsylvania's beautiful Schuylkill County with pride and professionalism.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact">
@@ -106,44 +104,43 @@ export default function NewAboutPage() {
                 <h2 className="text-3xl font-bold text-gray-900 mb-6">Our Story</h2>
                 <div className="space-y-4 text-gray-600">
                   <p>
-                    Founded in 2010 in Delaware, Delaware Golf Carts began with a simple mission: 
+                    Founded in 2010 in Pennsylvania, Schuylkill Golf Carts began with a simple mission: 
                     to provide high-quality golf carts and exceptional service to customers throughout all 
-                    of Delaware's three counties and diverse communities.
+                    of Schuylkill County's diverse communities and townships.
                   </p>
                   <p>
-                    Delaware stands as a unique state with just three counties, encompassing 
-                    everything from Wilmington's urban energy in New Castle County to Dover's political center in Kent County, and from the 
-                    famous resort communities of Rehoboth Beach and Bethany Beach to historic towns like Lewes and New Castle.
+                    Schuylkill County stands as a beautiful region in Pennsylvania with rich coal mining heritage, encompassing 
+                    everything from Pottsville's historic downtown to Tamaqua's charming small-town atmosphere, and from the 
+                    scenic mountain communities of Orwigsburg to the vibrant neighborhoods of Saint Clair.
                   </p>
                   <p>
-                    Delaware holds a special place in American history as the "First State" to ratify the Constitution, with communities like Lewes being 
-                    the "First Town in the First State." Today, Delaware is equally 
-                    renowned for its pristine beaches, championship golf courses, beautiful communities from Wilmington to the coast, and thriving businesses that appreciate 
+                    Schuylkill County holds a special place in Pennsylvania's industrial history with its coal mining heritage and beautiful mountain landscapes. 
+                    Today, Schuylkill County is equally renowned for its outdoor recreation opportunities, golf courses, beautiful communities from Pottsville to Pine Grove, and thriving businesses that appreciate 
                     premium recreational vehicles.
                   </p>
                   <p>
-                    With Delaware's excellent highway system including I-95, Route 1, and Route 13, 
-                    and the state's beautiful coastal and inland communities from Wilmington to Rehoboth Beach, Delaware attracts residents and visitors who 
+                    With Schuylkill County's excellent highway system including I-81, Route 61, and local scenic routes, 
+                    and the county's beautiful mountainous and valley communities from Pottsville to Mount Carmel, Schuylkill County attracts residents and visitors who 
                     demand excellence in every aspect of their lives—including their golf cart experience.
                   </p>
                   <p>
-                    From the beach towns of Dewey Beach and Ocean View to the urban centers of Wilmington and Dover, we proudly serve all 
-                    Delaware municipalities with premium EVOLUTION and DENAGO golf carts, understanding that our customers expect nothing 
-                    less than the finest quality and service throughout the First State.
+                    From the mountain towns of Pine Grove and Tremont to the urban centers of Pottsville and Tamaqua, we proudly serve all 
+                    Schuylkill County municipalities with premium EVOLUTION and DENAGO golf carts, understanding that our customers expect nothing 
+                    less than the finest quality and service throughout Pennsylvania's beautiful Schuylkill County.
                   </p>
                 </div>
 
                 <div className="mt-8 grid grid-cols-3 gap-4">
                   <div className="text-center">
                     <div className="text-2xl font-bold text-theme-orange">15+</div>
-                    <div className="text-sm text-gray-600">Years Serving Delaware</div>
+                    <div className="text-sm text-gray-600">Years Serving Schuylkill County</div>
                   </div>
                   <div className="text-center">
                     <div className="text-2xl font-bold text-theme-orange">1000+</div>
                     <div className="text-sm text-gray-600">Satisfied Customers</div>
                   </div>
                   <div className="text-center">
-                    <div className="text-2xl font-bold text-theme-orange">{DELAWARE_MUNICIPALITIES_LIST.length}</div>
+                    <div className="text-2xl font-bold text-theme-orange">23</div>
                     <div className="text-sm text-gray-600">Municipalities Served</div>
                   </div>
                 </div>
@@ -152,24 +149,24 @@ export default function NewAboutPage() {
               <div className="relative">
                 <div className="w-full h-64 sm:h-80 md:h-96 rounded-2xl overflow-hidden shadow-lg">
                   <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d195876.91772958!2d-75.5!3d39.0!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a1e6a1b7b7b%3A0x6f5e8c5e8c5e8c5e!2sDelaware%2C%20USA!5e0!3m2!1sen!2sus!4v1753817570000!5m2!1sen!2sus"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d100000!2d-76.1955!3d40.6859!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f11.5!3m3!1m2!1s0x89c63bbc94e5b7a5%3A0x8c4c0e6a0a7b9c8d!2sSchuylkill%20County%2C%20PA%2C%20USA!5e0!3m2!1sen!2sus!4v1756232000000!5m2!1sen!2sus"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
                     allowFullScreen
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    title="Delaware Service Area Map"
+                    title="Schuylkill County Service Area Map"
                   ></iframe>
                 </div>
                 <div className="mt-6 text-center">
-                  <h3 className="text-xl font-semibold mb-2 text-gray-900">Delaware Golf Carts Service</h3>
+                  <h3 className="text-xl font-semibold mb-2 text-gray-900">Schuylkill Golf Carts Service</h3>
                   <div className="grid md:grid-cols-1 gap-4 text-sm">
                     <div className="bg-white p-4 rounded-lg shadow">
-                      <h4 className="font-semibold text-theme-orange">Delaware Golf Carts</h4>
-                      <p className="text-gray-600">Serving all Delaware counties</p>
+                      <h4 className="font-semibold text-theme-orange">Schuylkill Golf Carts</h4>
+                      <p className="text-gray-600">Serving all Schuylkill County municipalities</p>
                       <p className="text-gray-700">1-844-844-6638</p>
-                      <p className="text-gray-600">info@delawaregolfcarts.com</p>
+                      <p className="text-gray-600">info@schuylkillgolfcarts.com</p>
                     </div>
                   </div>
                 </div>
@@ -237,54 +234,52 @@ export default function NewAboutPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="text-center mb-12">
               <h2 className="text-3xl font-bold text-gray-900 mb-4">Our Service Area</h2>
-              <p className="text-lg text-gray-600">Proudly serving all of Sussex County, Delaware</p>
+              <p className="text-lg text-gray-600">Proudly serving all of Schuylkill County, Pennsylvania</p>
             </div>
 
             <div className="grid md:grid-cols-3 gap-6 mb-12">
               <Card className="text-center">
                 <CardHeader>
                   <MapPin className="w-12 h-12 text-theme-orange mx-auto mb-4" />
-                  <CardTitle>Northern Sussex County</CardTitle>
+                  <CardTitle>Northern Schuylkill County</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600 mb-4">Milford, Milton, Ellendale, and northern inland communities</p>
-                  <Badge variant="secondary">9 Municipalities</Badge>
+                  <p className="text-gray-600 mb-4">Pottsville, Saint Clair, Orwigsburg, and northern communities</p>
+                  <Badge variant="secondary">8 Municipalities</Badge>
                 </CardContent>
               </Card>
 
               <Card className="text-center">
                 <CardHeader>
                   <MapPin className="w-12 h-12 text-theme-orange mx-auto mb-4" />
-                  <CardTitle>Central Sussex County</CardTitle>
+                  <CardTitle>Central Schuylkill County</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600 mb-4">Georgetown, Seaford, Bridgeville, and central Delaware towns</p>
-                  <Badge variant="secondary">9 Municipalities</Badge>
+                  <p className="text-gray-600 mb-4">Tamaqua, Pine Grove, Tremont, and central townships</p>
+                  <Badge variant="secondary">8 Municipalities</Badge>
                 </CardContent>
               </Card>
 
               <Card className="text-center">
                 <CardHeader>
                   <MapPin className="w-12 h-12 text-theme-orange mx-auto mb-4" />
-                  <CardTitle>Delaware Coastal Region</CardTitle>
+                  <CardTitle>Southern Schuylkill County</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600 mb-4">Rehoboth Beach, Bethany Beach, Lewes, and all coastal communities</p>
-                  <Badge variant="secondary">9 Municipalities</Badge>
+                  <p className="text-gray-600 mb-4">Mount Carmel, Shenandoah, Mahanoy City, and southern townships</p>
+                  <Badge variant="secondary">7 Municipalities</Badge>
                 </CardContent>
               </Card>
             </div>
 
             <div className="bg-white p-8 rounded-2xl shadow-lg">
-              <h3 className="text-2xl font-bold text-center mb-6">Complete Sussex County Coverage</h3>
+              <h3 className="text-2xl font-bold text-center mb-6">Complete Schuylkill County Coverage</h3>
               <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 text-sm text-gray-600">
-                {DELAWARE_MUNICIPALITIES_LIST.map((municipality: Municipality, index: number) => (
+                {["Pottsville", "Tamaqua", "Saint Clair", "Orwigsburg", "Pine Grove", "Schuylkill Haven", "Minersville", "Tremont", "Auburn", "Mount Carmel", "Shenandoah", "Mahanoy City", "Ashland", "Frackville", "New Philadelphia", "Port Carbon", "Deer Lake", "Landingville", "North Manheim", "Norwegian", "Cass", "Branch", "Wayne", "West Penn"].map((municipality, index) => (
                   <div key={index} className="text-center py-2">
-                    <Link href={municipality.url}>
-                      <span className="text-theme-orange font-medium hover:text-orange-600 cursor-pointer transition-colors">
-                        {municipality.name} {municipality.type}
-                      </span>
-                    </Link>
+                    <span className="text-theme-orange font-medium">
+                      {municipality}
+                    </span>
                   </div>
                 ))}
               </div>
@@ -296,7 +291,7 @@ export default function NewAboutPage() {
         <section className="py-16 bg-theme-primary text-white">
           <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
             <h2 className="text-3xl font-bold mb-6">
-              Ready to Experience the Rehoboth Golf Carts Difference?
+              Ready to Experience the Schuylkill Golf Carts Difference?
             </h2>
             <p className="text-xl mb-8">
               Join thousands of satisfied customers who trust us for their golf cart needs.
@@ -337,7 +332,7 @@ export default function NewAboutPage() {
                   <CardTitle>Email Us</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-lg font-medium text-theme-orange mb-2">info@lackawannagolfcarts.com</p>
+                  <p className="text-lg font-medium text-theme-orange mb-2">info@schuylkillgolfcarts.com</p>
                   <p className="text-gray-600">Quick response guaranteed</p>
                 </CardContent>
               </Card>
