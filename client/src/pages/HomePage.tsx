@@ -24,8 +24,8 @@ export default function HomePage() {
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Schuylkill Golf Carts - Premier Electric Golf Cart Dealership in Schuylkill County, Pennsylvania"
-        description="Discover premium electric golf carts from Denago and Evolution at Schuylkill Golf Carts. Expert sales, service, rentals, and financing throughout Schuylkill County, Pennsylvania."
+        title="Schuylkill Golf Carts - County Premier Dealership"
+        description="Discover premium electric golf carts from Denago and Evolution throughout Schuylkill County with expert sales, service, and rental solutions. Call 1-844-844-6638."
         keywords="golf carts Pennsylvania, electric golf carts Schuylkill County, Denago golf carts, Evolution golf carts, Pennsylvania golf cart sales service rentals, Pottsville, Tamaqua, Orwigsburg"
         canonicalUrl="https://schuylkillgolfcarts.com/"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"

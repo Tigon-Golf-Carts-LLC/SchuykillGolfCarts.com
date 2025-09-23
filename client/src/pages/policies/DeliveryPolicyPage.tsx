@@ -5,8 +5,8 @@ export default function DeliveryPolicyPage() {
   return (
     <>
       <SEOHead 
-        title="Delivery Policy | Schuylkill Golf Carts"
-        description="Learn about delivery options, fees, and policies for golf cart purchases and rentals in Schuylkill County, Pennsylvania. Free delivery zones and scheduling information."
+        title="Delivery Policy"
+        description="Learn about delivery options, fees, and policies for golf cart purchases and rentals in Schuylkill County, Pennsylvania with free delivery zones. Call 1-844-844-6638."
         keywords="delivery policy, golf cart delivery, Schuylkill County delivery, Pennsylvania golf cart shipping"
       />
       
@@ -26,7 +26,7 @@ export default function DeliveryPolicyPage() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white rounded-lg shadow-lg p-8">
             <div className="text-center mb-8">
-              <h1 className="text-3xl font-bold text-theme-primary mb-4">Delivery Policy</h1>
+              <h2 className="text-3xl font-bold text-theme-primary mb-4">Delivery Policy</h2>
               <p className="text-gray-600">Effective Date: January 23, 2025</p>
             </div>
 
