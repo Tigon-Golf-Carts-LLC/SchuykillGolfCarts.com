@@ -106,9 +106,9 @@ export default function LocalBusinessSchema({
         "name": areaServed
       },
       "sameAs": [
-        "https://www.facebook.com/lehighgolfcarts",
-        "https://twitter.com/lehighgolfcarts",
-        "https://www.instagram.com/lehighgolfcarts"
+        "https://www.facebook.com/schuylkillgolfcarts",
+        "https://twitter.com/schuylkillgolfcarts",
+        "https://www.instagram.com/schuylkillgolfcarts"
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
