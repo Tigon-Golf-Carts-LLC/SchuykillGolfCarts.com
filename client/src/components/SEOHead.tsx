@@ -61,23 +61,23 @@ export default function SEOHead({
     // Set favicon
     const existingFavicon = document.querySelector('link[rel="icon"]');
     if (existingFavicon) {
-      existingFavicon.setAttribute("href", "/attached_assets/Schuylkill Golf Carts (1)_1756302423656.png");
+      existingFavicon.setAttribute("href", "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts (1)_1756302423656.png");
     } else {
       const favicon = document.createElement("link");
       favicon.rel = "icon";
       favicon.type = "image/png";
-      favicon.href = "/attached_assets/Schuylkill Golf Carts (1)_1756302423656.png";
+      favicon.href = "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts (1)_1756302423656.png";
       document.head.appendChild(favicon);
     }
 
     // Set apple touch icon
     const existingAppleIcon = document.querySelector('link[rel="apple-touch-icon"]');
     if (existingAppleIcon) {
-      existingAppleIcon.setAttribute("href", "/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png");
+      existingAppleIcon.setAttribute("href", "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png");
     } else {
       const appleIcon = document.createElement("link");
       appleIcon.rel = "apple-touch-icon";
-      appleIcon.href = "/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png";
+      appleIcon.href = "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts (1)_1756301691192.png";
       document.head.appendChild(appleIcon);
     }
 
@@ -97,7 +97,7 @@ export default function SEOHead({
     updateOGTag("og:title", title);
     updateOGTag("og:description", description);
     updateOGTag("og:type", ogType);
-    updateOGTag("og:image", `https://schuylkillgolfcarts.com${ogImage}`);
+    updateOGTag("og:image", ogImage.startsWith('http') ? ogImage : `https://schuylkillgolfcarts.com${ogImage}`);
     updateOGTag("og:image:width", "1200");
     updateOGTag("og:image:height", "630");
     updateOGTag("og:image:type", "image/jpeg");
@@ -123,7 +123,7 @@ export default function SEOHead({
     updateTwitterTag("twitter:card", "summary_large_image");
     updateTwitterTag("twitter:title", title);
     updateTwitterTag("twitter:description", description);
-    updateTwitterTag("twitter:image", `https://schuylkillgolfcarts.com${ogImage}`);
+    updateTwitterTag("twitter:image", ogImage.startsWith('http') ? ogImage : `https://schuylkillgolfcarts.com${ogImage}`);
     updateTwitterTag("twitter:image:width", "1200");
     updateTwitterTag("twitter:image:height", "630");
     updateTwitterTag("twitter:site", "@schuylkillgolfcarts");
@@ -146,7 +146,7 @@ export default function SEOHead({
         "email": "info@schuylkillgolfcarts.com",
         "url": canonicalUrl,
         "logo": "https://schuylkillgolfcarts.com/attached_assets/Schuylkill Golf Carts (1)_1756302423656.png",
-        "image": `https://schuylkillgolfcarts.com${ogImage}`,
+        "image": ogImage.startsWith('http') ? ogImage : `https://schuylkillgolfcarts.com${ogImage}`,
         "serviceArea": {
           "@type": "GeoCircle",
           "geoMidpoint": {
