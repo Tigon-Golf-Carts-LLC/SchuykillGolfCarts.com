@@ -53,11 +53,11 @@ export default function MontgomeryCountyMunicipalityPage({ municipality }: Montg
   const pageTitle = `${municipality.name} Golf Carts - Montgomery County's Premier Dealership | Sales, Service & Rentals`;
   const pageDescription = `Professional golf cart sales, service, and rentals in ${fullName}. Montgomery County Golf Carts offers premium DENAGO and EVOLUTION electric golf carts with expert service for ${municipality.name} residents.`;
   const pageKeywords = `${municipality.name} golf carts, ${fullName} golf cart sales, Montgomery County golf carts, electric golf carts ${municipality.name}, golf cart service ${municipality.name}, golf cart rentals ${municipality.name}, Pennsylvania golf carts`;
-  const canonicalUrl = `https://montcogolfcarts.com${municipality.url}`;
+  const canonicalUrl = `https://schuylkillgolfcarts.com${municipality.url}`;
 
   const businessHours = "Mon-Fri: 8:00 AM - 6:00 PM, Sat: 9:00 AM - 4:00 PM, Sun: Closed";
   const businessPhone = "1-844-844-6638";
-  const businessEmail = "info@montcogolfcarts.com";
+  const businessEmail = "info@schuylkillgolfcarts.com";
 
   return (
     <>

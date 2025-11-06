@@ -183,7 +183,7 @@ function CommunityRentalPage({
         title={pageTitle}
         description={pageDescription}
         keywords={keywords}
-        canonicalUrl={`https://montcogolfcarts.com/${slug}`}
+        canonicalUrl={`https://schuylkillgolfcarts.com/${slug}`}
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_OlTDU4v9StGOZo5AygNb9A_bbx-4nIbSSGW4LKOIV9o3w_1753383770677.png"
         ogType="website"
       />
@@ -305,7 +305,7 @@ function CommunityRentalPage({
                 <h3 className="text-2xl font-bold text-gray-900 mb-4">Email Us</h3>
                 <p className="text-gray-600 mb-4">Get rental information and quotes</p>
                 <div className="flex flex-col md:flex-row justify-center items-center gap-4">
-                  <span className="text-lg font-semibold text-gray-700">info@montcogolfcarts.com</span>
+                  <span className="text-lg font-semibold text-gray-700">info@schuylkillgolfcarts.com</span>
                   <Link href="/contact">
                     <Button className="bg-blue-600 hover:bg-blue-700 text-white">
                       Contact Form
