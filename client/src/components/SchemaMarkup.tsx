@@ -25,7 +25,7 @@ export const generateOrganizationSchema = () => ({
     "https://schuylkillgolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
   ],
   "telephone": "1-844-844-6638",
-  "email": "sales@tigongolfcarts.com",
+  "email": "info@schuylkillgolfcarts.com",
   "address": {
     "@type": "PostalAddress",
     "addressRegion": "PA",
@@ -50,8 +50,8 @@ export const generateOrganizationSchema = () => ({
   "slogan": "Professional golf cart services delivered to your town",
   "brand": ["DENAGO", "EVOLUTION"],
   "sameAs": [
-    "https://www.facebook.com/carbongolfcarts",
-    "https://www.instagram.com/carbongolfcarts"
+    "https://www.facebook.com/schuylkillgolfcarts",
+    "https://www.instagram.com/schuylkillgolfcarts"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -90,7 +90,7 @@ export const generateLocalBusinessSchema = () => ({
   "description": "Premier golf cart dealer serving Schuylkill County municipalities with electric vehicle sales, service, and rentals.",
   "url": "https://schuylkillgolfcarts.com",
   "telephone": "1-844-844-6638",
-  "email": "sales@tigongolfcarts.com",
+  "email": "info@schuylkillgolfcarts.com",
   "priceRange": "$$$",
   "currenciesAccepted": "USD",
   "paymentAccepted": "Cash, Credit Card, Financing",
@@ -323,7 +323,7 @@ export const generateContactPageSchema = () => ({
       },
       {
         "@type": "ContactPoint",
-        "email": "sales@tigongolfcarts.com",
+        "email": "info@schuylkillgolfcarts.com",
         "contactType": "sales",
         "areaServed": "US"
       }
